@@ -23,4 +23,5 @@ Opens `http://localhost:8042` and serves the directory with Python's built-in HT
 - `hodgepodge/` — a catch-all for small, self-contained single-page tools. Each subdirectory is
   one independent HTML page (inline `<style>` and `<script>`, no shared assets or build step)
   linked from `index.html`. Add new mini-tools here following the same pattern: one folder per
-  tool, one self-contained `index.html`.
+  tool, one self-contained `index.html`. A tool may load a library from a CDN via an import map
+  with a pinned version (e.g. `merge-forms` uses three.js from jsDelivr); nothing is vendored or installed.
